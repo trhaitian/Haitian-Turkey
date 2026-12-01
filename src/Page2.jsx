@@ -103,7 +103,7 @@ export default function Page2() {
 
             <div className="spec-row">
               <span>Robot</span>
-              <span>VD-1100ID</span>
+              <span>VD-1300ID</span>
             </div>
 
             <div className="spec-row">
