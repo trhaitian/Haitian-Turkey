@@ -4,9 +4,11 @@ import Carousel from "react-bootstrap/Carousel";
 import Card from "react-bootstrap/Card";
 import { Button } from "antd";
 import HaitianLogo from "./Images/HaitianTurkeylogo.png";
+import HaitianFooterLogo from "./Images/HaitianTurkeyfooterlogo.png";
 import EventLogo from "./Images/EventLogo.png";
 import Event1 from "./Images/EventImage1.png";
 import Event2 from "./Images/EventImage2.png";
+import Stall0 from "./Images/Stall0.png";
 import Stall1 from "./Images/Stall1.png";
 import Stall2 from "./Images/Stall2.png";
 import Stall3 from "./Images/Stall3.png";
@@ -184,6 +186,14 @@ export default function LandingPage() {
                 interval={3000}
                 data-bs-theme="light"
               >
+                <Carousel.Item>
+                  <img
+                    className="d-block w-100 carousel-img rounded-3"
+                    src={Stall0}
+                    alt="Event Slide 2"
+                  />
+                </Carousel.Item>
+
                 <Carousel.Item>
                   <img
                     className="d-block w-100 carousel-img rounded-3"
@@ -552,9 +562,9 @@ export default function LandingPage() {
           <div className="container py-4">
             <div className="row align-items-center footer-row">
               {/* Logo */}
-              <div className="col-12 col-lg-3 mb-3 mb-lg-0 d-flex justify-content-center justify-content-lg-start">
+              <div className="footer-logo-col">
                 <img
-                  src={HaitianLogo}
+                  src={HaitianFooterLogo}
                   alt="Haitian Logo"
                   className="footer-logo"
                   onClick={() =>
@@ -562,45 +572,43 @@ export default function LandingPage() {
                   }
                 />
               </div>
-              {/* Contact Person */}
-              <div className="col-12 col-lg-2 footer-item">
-                <FontAwesomeIcon icon={faUser} />
 
-                <span className="haitianColor fw-semibold ms-2">
-                  Jamen Wang
-                </span>
+              {/* Contact Person */}
+              <div className="footer-item footer-contact">
+                <FontAwesomeIcon icon={faUser} />
+                <span className="haitianColor fw-semibold">Jamen Wang</span>
               </div>
 
               {/* Phone */}
-              <div className="col-12 col-lg-2 footer-item">
+              <div className="footer-item footer-phone">
                 <FontAwesomeIcon icon={faPhone} />
                 <a
-                  className="ms-2 haitianColor text-decoration-none"
-                  href="tel:+905323581889"
+                  className="haitianColor text-decoration-none"
+                  href="tel:+905368823975"
                 >
                   +90 536 882 39 75
                 </a>
               </div>
 
               {/* Website */}
-              <div className="col-12 col-lg-2 footer-item">
+              <div className="footer-item footer-website">
                 <FontAwesomeIcon icon={faGlobe} />
                 <a
                   href="https://www.haitian.com.tr/"
                   target="_blank"
                   rel="noreferrer"
-                  className="ms-2 haitianColor text-decoration-none"
+                  className="haitianColor text-decoration-none"
                 >
                   www.haitian.com.tr
                 </a>
               </div>
 
               {/* Email */}
-              <div className="col-12 col-lg-3 footer-item ">
+              <div className="footer-item footer-email">
                 <FontAwesomeIcon icon={faAt} />
                 <a
-                  href="mailto:bulent.yuksel@haitian.com.tr"
-                  className="ms-2 haitianColor text-decoration-none"
+                  href="mailto:wmj13575@mail.haitian.com"
+                  className="haitianColor text-decoration-none"
                 >
                   wmj13575@mail.haitian.com
                 </a>

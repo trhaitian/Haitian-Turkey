@@ -1,6 +1,8 @@
 import React, { useState, useEffect, useRef } from "react";
 import Navbar from "react-bootstrap/Navbar";
 import HaitianLogo from "./Images/HaitianTurkeylogo.png";
+import HaitianFooterLogo from "./Images/HaitianTurkeyfooterlogo.png";
+
 import EventLogo from "./Images/EventLogo.png";
 import Product2 from "./Images/RubbishBin.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -156,9 +158,9 @@ export default function Page3() {
         <div className="container py-4">
             <div className="row align-items-center footer-row">
               {/* Logo */}
-              <div className="col-12 col-lg-3 mb-3 mb-lg-0 d-flex justify-content-center justify-content-lg-start">
+              <div className="footer-logo-col">
                 <img
-                  src={HaitianLogo}
+                  src={HaitianFooterLogo}
                   alt="Haitian Logo"
                   className="footer-logo"
                   onClick={() =>
@@ -166,45 +168,43 @@ export default function Page3() {
                   }
                 />
               </div>
-              {/* Contact Person */}
-              <div className="col-12 col-lg-2 footer-item">
-                <FontAwesomeIcon icon={faUser} />
 
-                <span className="haitianColor fw-semibold ms-2">
-                  Jamen Wang
-                </span>
+              {/* Contact Person */}
+              <div className="footer-item footer-contact">
+                <FontAwesomeIcon icon={faUser} />
+                <span className="haitianColor fw-semibold">Jamen Wang</span>
               </div>
 
               {/* Phone */}
-              <div className="col-12 col-lg-2 footer-item">
+              <div className="footer-item footer-phone">
                 <FontAwesomeIcon icon={faPhone} />
                 <a
-                  className="ms-2 haitianColor text-decoration-none"
-                  href="tel:+905323581889"
+                  className="haitianColor text-decoration-none"
+                  href="tel:+905368823975"
                 >
                   +90 536 882 39 75
                 </a>
               </div>
 
               {/* Website */}
-              <div className="col-12 col-lg-2 footer-item">
+              <div className="footer-item footer-website">
                 <FontAwesomeIcon icon={faGlobe} />
                 <a
                   href="https://www.haitian.com.tr/"
                   target="_blank"
                   rel="noreferrer"
-                  className="ms-2 haitianColor text-decoration-none"
+                  className="haitianColor text-decoration-none"
                 >
                   www.haitian.com.tr
                 </a>
               </div>
 
               {/* Email */}
-              <div className="col-12 col-lg-3 footer-item ">
+              <div className="footer-item footer-email">
                 <FontAwesomeIcon icon={faAt} />
                 <a
-                  href="mailto:bulent.yuksel@haitian.com.tr"
-                  className="ms-2 haitianColor text-decoration-none"
+                  href="mailto:wmj13575@mail.haitian.com"
+                  className="haitianColor text-decoration-none"
                 >
                   wmj13575@mail.haitian.com
                 </a>

@@ -1,3 +1,15 @@
+/*
+  Corrected App.css
+  Based on the supplied stylesheet.
+  Existing visual styles are retained; duplicate/conflicting declarations
+  are consolidated and footer breakpoints are corrected.
+
+  Footer JSX expected classes:
+  .footer-container > .footer-row
+  .footer-logo-col > .footer-logo
+  .footer-item (footer-contact / footer-phone / footer-website / footer-email)
+*/
+
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 
 body,
@@ -85,7 +97,6 @@ div {
 .event-text-anim.delay2 { animation-delay: 0.6s; }
 .event-text-anim.delay3 { animation-delay: 0.9s; }
 
-.event-text-anim.delay3 { animation-delay: 0.12s; }
 
 @keyframes textReveal {
   to {
@@ -151,9 +162,6 @@ div {
   transform: scale(1.05);
 }
 
-.transition-img {
-  transition: opacity 0.3s ease, transform 0.3s ease;
-}
 .image-wrapper {
   position: relative;
   overflow: hidden;
@@ -255,9 +263,6 @@ div {
   font-size: 14px !important;
 }
 
-.haitianColor {
-  color: #133271;
-}
 
 .page-content {
   margin-top: 10%;
@@ -266,16 +271,6 @@ div {
   margin-top: 10%;
 }
 
-.reveal-section {
-  opacity: 0;
-  transform: translateY(-100px);
-  transition: all 0.8s ease;
-}
-
-.reveal-section.show {
-  opacity: 1;
-  transform: translateY(0px);
-}
 .bannerSectionText1 {
   font-size: 60px;
   font-weight: bold;
@@ -396,9 +391,6 @@ div {
   .page-content {
     margin-top: 23%;
   }
-  .page-content {
-    margin-top: 23%;
-  }
   .bannerSectionText1 {
     font-size: 18px;
     font-weight: bold;
@@ -446,6 +438,7 @@ div {
     font-size: 20px;
     font-weight: bold;
   }
+  
 }
 
 /* Tablet Landscape */
@@ -655,6 +648,72 @@ div {
 }
 }
 
+@media screen and (min-width: 1200px) {
+
+  .footer-container {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .footer-row {
+    display: grid !important;
+    grid-template-columns: 1.25fr 0.85fr 1.2fr 1.3fr 1.5fr;
+    align-items: center;
+    gap: 12px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .footer-row > div {
+    width: auto;
+    max-width: 100%;
+    min-width: 0;
+    padding-left: 0;
+    padding-right: 0;
+    margin-bottom: 0 !important;
+  }
+
+  .footer-logo-col {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .footer-logo {
+    width: 100%;
+    max-width: 155px;
+    height: auto;
+  }
+
+  .footer-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    min-width: 0;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 0;
+    text-align: left;
+  }
+
+  .footer-item svg {
+    flex-shrink: 0;
+  }
+
+  .footer-item a,
+  .footer-item span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    margin-left: 0 !important;
+  }
+
+  .footer-divider {
+    margin: 25px 0 20px;
+  }
+}
+
 @media (max-width: 768px) {
   .footer-logo {
     max-width: 30%;
@@ -698,5 +757,79 @@ div {
 
   .footer-item {
     font-size: 13px;
+  }
+}
+
+
+/* =========================================
+   TABLET FOOTER FIX
+   577px - 1199px
+========================================= */
+
+@media screen and (min-width: 577px) and (max-width: 1199px) {
+
+  .footer-container {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .footer-container .footer-row {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 25px;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Logo occupies the full first row */
+  .footer-container .footer-logo-col {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .footer-container .footer-logo {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Contact details in two columns */
+  .footer-container .footer-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 9px;
+    width: 100%;
+    min-width: 0;
+    margin: 0 !important;
+    padding: 0;
+    font-size: 14px;
+    text-align: left;
+    line-height: 1.5;
+  }
+
+  .footer-container .footer-item svg {
+    flex-shrink: 0;
+  }
+
+  .footer-container .footer-item a,
+  .footer-container .footer-item span {
+    min-width: 0;
+    margin-left: 0 !important;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-container .footer-divider {
+    margin: 25px 0 20px;
+  }
+
+  .footer-container .text-center {
+    text-align: center !important;
   }
 }
