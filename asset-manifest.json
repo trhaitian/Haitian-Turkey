@@ -1,10 +1,10 @@
 {
   "files": {
     "main.css": "/Haitian-Turkey/static/css/main.1086b6b0.css",
-    "main.js": "/Haitian-Turkey/static/js/main.8b8f1fda.js",
+    "main.js": "/Haitian-Turkey/static/js/main.c88d640f.js",
     "static/js/453.c9cbc37c.chunk.js": "/Haitian-Turkey/static/js/453.c9cbc37c.chunk.js",
-    "static/media/Cheesebox.png": "/Haitian-Turkey/static/media/Cheesebox.50c35026f3b18c92d1a9.png",
     "static/media/Reflector.png": "/Haitian-Turkey/static/media/Reflector.271b6d92be0e7809ab70.png",
+    "static/media/Cheesebox.png": "/Haitian-Turkey/static/media/Cheesebox.9c5849d35ccb722610c4.png",
     "static/media/Stall3.png": "/Haitian-Turkey/static/media/Stall3.fe907f2cc7a9e1a6973d.png",
     "static/media/Stall1.png": "/Haitian-Turkey/static/media/Stall1.710772ca94803b18d2d0.png",
     "static/media/Stall5.png": "/Haitian-Turkey/static/media/Stall5.8f6fa3b5aed131377cba.png",
@@ -27,11 +27,11 @@
     "static/media/HaitianTurkeylogo.png": "/Haitian-Turkey/static/media/HaitianTurkeylogo.35d78816797a8d57be1e.png",
     "index.html": "/Haitian-Turkey/index.html",
     "main.1086b6b0.css.map": "/Haitian-Turkey/static/css/main.1086b6b0.css.map",
-    "main.8b8f1fda.js.map": "/Haitian-Turkey/static/js/main.8b8f1fda.js.map",
+    "main.c88d640f.js.map": "/Haitian-Turkey/static/js/main.c88d640f.js.map",
     "453.c9cbc37c.chunk.js.map": "/Haitian-Turkey/static/js/453.c9cbc37c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.1086b6b0.css",
-    "static/js/main.8b8f1fda.js"
+    "static/js/main.c88d640f.js"
   ]
 }
