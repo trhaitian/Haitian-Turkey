@@ -286,7 +286,7 @@ export default function LandingPage() {
                       <p className="m-0 p-0 haitianColor">
                         Product: 4 cavity reflectors
                       </p>
-                      <p className="m-0 p-0 haitianColor">Robot: VD-1100ID</p>
+                      <p className="m-0 p-0 haitianColor">Robot: VD-1300ID</p>
                     </Card.Text>
                     <div className="btn-wrapper">
                       <Button
@@ -306,7 +306,7 @@ export default function LandingPage() {
                       <p className="m-0 p-0 haitianColor">
                         Product: 4 cavity reflectors
                       </p>
-                      <p className="m-0 p-0 haitianColor">Robot: VD-1100ID</p>
+                      <p className="m-0 p-0 haitianColor">Robot: VD-1300ID</p>
                     </Card.Text>
                     <div className="btn-wrapper">
                       <Button
@@ -421,7 +421,7 @@ export default function LandingPage() {
                         Product: 4 cavity 1L Cheese box
                       </p>
 
-                      <p className="m-0 p-0 haitianColor">Robot: VD-1300ID</p>
+                      <p className="m-0 p-0 haitianColor">Robot: VD-1100ID</p>
                     </Card.Text>
                     <div className="btn-wrapper">
                       <Button
@@ -442,7 +442,7 @@ export default function LandingPage() {
                         Product: 4 cavity 1L Cheese box
                       </p>
 
-                      <p className="m-0 p-0 haitianColor">Robot: VD-1300ID</p>
+                      <p className="m-0 p-0 haitianColor">Robot: VD-1100ID</p>
                     </Card.Text>
                     <div className="btn-wrapper">
                       <Button

@@ -2,7 +2,6 @@ import React, { useState, useEffect, useRef } from "react";
 import Navbar from "react-bootstrap/Navbar";
 import HaitianLogo from "./Images/HaitianTurkeylogo.png";
 import HaitianFooterLogo from "./Images/HaitianTurkeyfooterlogo.png";
-
 import EventLogo from "./Images/EventLogo.png";
 import Product1 from "./Images/Reflector.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -153,7 +152,7 @@ export default function Page1() {
 
             <div className="spec-row">
               <span>Robot</span>
-              <span>VD-1100ID</span>
+              <span>VD-1300ID</span>
             </div>
 
             <div className="spec-row">

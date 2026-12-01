@@ -2,7 +2,6 @@ import React, { useState, useEffect, useRef } from "react";
 import Navbar from "react-bootstrap/Navbar";
 import HaitianLogo from "./Images/HaitianTurkeylogo.png";
 import HaitianFooterLogo from "./Images/HaitianTurkeyfooterlogo.png";
-
 import EventLogo from "./Images/EventLogo.png";
 import Product2 from "./Images/RubbishBin.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
