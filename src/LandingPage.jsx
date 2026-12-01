@@ -418,7 +418,7 @@ export default function LandingPage() {
                     </Card.Title>
                     <Card.Text>
                       <p className="m-0 p-0 haitianColor">
-                        Product: 4 cavity 1L Cheese box
+                        Product: 4cavity400ml Cheesebox
                       </p>
 
                       <p className="m-0 p-0 haitianColor">Robot: VD-1300ID</p>
@@ -439,7 +439,7 @@ export default function LandingPage() {
                     </Card.Title>
                     <Card.Text>
                       <p className="m-0 p-0 haitianColor">
-                        Product: 4 cavity 1L Cheese box
+                        Product: 4cavity400ml Cheesebox
                       </p>
 
                       <p className="m-0 p-0 haitianColor">Robot: VD-1300ID</p>
